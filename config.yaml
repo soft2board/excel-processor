@@ -1,0 +1,20 @@
+input_dir: input
+output_dir: output
+encoding: utf-8
+sheet_name: null  # null = first sheet, or specify e.g. "Sheet1"
+
+clean:
+  strip_whitespace: true
+  remove_duplicates: true
+  fill_na: ""
+  drop_empty_rows: true
+  standardize_dates: true
+  fix_encoding: true
+
+merge:
+  join: outer  # inner, outer, left, right
+  on: null  # column name to join on, null = auto-detect common columns
+
+transform:
+  date_format: "%Y-%m-%d"
+  numeric_decimal: 2
